@@ -3,6 +3,7 @@
   "short_name": "調よみ",
   "description": "楽譜の調号から調を読み取る練習帳。手がかりクイズ・聴き取りクイズ・調の一覧・五度圏",
   "lang": "ja",
+  "id": "/chou-yomi/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
